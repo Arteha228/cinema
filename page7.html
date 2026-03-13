@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="page7.css">
+</head>
+<body>
+<!--   <input type="text" placeholder="введіть ваше ім'я">
+    <input type="password">
+    <input type="date">
+    <input type="color">
+    <input type="radio">
+    <input type="radio">
+    <input type="radio">
+    <input type="checkbox">
+    <input type="checkbox">
+    <input type="email">
+    <input type="submit" value="якщо ти лох нажми сюди">
+    <textarea></textarea>
+    <select>
+        <option>Київ</option>
+         <option>Житомир</option>
+          <option>Львів</option>
+           <option>Черкаси</option>
+    </select>-->
+    <form action="/submit" method="post" class="form">
+        <label for="user_name" class="user">Name</label>
+        <input id="user_name" type="text" name="name" placeholder="Enter your name" required class="userinfo">
+        <label for="user_email" class="user">Електронна пошта</label>
+        <input id="user_email" type="emeil" name="emeil" placeholder="Enter your email" required class="userinfo">
+        <label  for="user_text" class="user">Відгук</label>
+        <textarea id="user_text" class="userinfo textarea" name="message" placeholder="Enter your message" required></textarea>
+            <label for="city">Місто</label>
+<select id="city" name="city" class="form-select">
+  <option value="">Оберіть місто</option>
+  <option value="kyiv">Київ</option>
+  <option value="lviv">Львів</option>
+  <option value="odesa">Одеса</option>
+  <option value="kharkiv">Харків</option>
+  <option value="dnipro">ЖИтомир</option>
+</select>
+            <input type="submit" name="submit" value="Enter" class="usersubmit">
+    </form>
+    <section calss="my_new_section">
+        <a href="home.html" class="about_info">Information</a>
+        <iframe src="https://www.google.com/maps" width="600" height="450"></iframe>
+    </section>
+</body>
+</html>

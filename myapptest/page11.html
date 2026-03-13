@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/> 
+    <title>Hollow Knight: Hallownest Map</title>
+    <style>
+        body {
+            
+            font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            min-height: 100vh;
+            color: #d1d1d1;
+            transition: background-color 0.8s ease; 
+            background-color: #0b0e14;
+        }
+        header {
+            background-color: #1a1c23;
+            color: #f0f0f0;
+            padding: 40px 20px;
+            border-bottom: 2px solid #3a3f4b;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .item {
+            background-color: #161922;
+            border: 1px solid #3a3f4b;
+            border-radius: 8px;
+            padding: 25px;
+            box-sizing: border-box;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .item:hover {
+            transform: translateY(-8px);
+            border-color: #7ba4ff;
+            box-shadow: 0 0 15px rgba(123, 164, 255, 0.3);
+        }
+        .item h3 { 
+            margin-top: 0; 
+            color: #aeb9cc; 
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        
+        @media(min-width: 1024px) {
+            .item { flex: 0 1 calc(33.33% - 20px); }
+        }
+        @media(min-width: 768px) and (max-width: 1023px) {
+            .item { flex: 0 1 calc(50% - 20px); }
+        }
+        @media (max-width: 767px) {
+            .item { flex: 0 1 90%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="main_title">Подорож Галлоунестом...</h1>
+        <p>Змінюй розмір екрана, щоб спуститися глибше</p>
+    </header>
+
+    <main>
+        <section class="item">
+            <h3>Dirtmouth</h3>
+            <p>Тихе містечко на поверхні. Останній притулок для мандрівників.</p>
+        </section>
+        <section class="item">
+            <h3>Forgotten Crossroads</h3>
+            <p>Заплутані шляхи, де колись кипіло життя, а тепер панує Зараження.</p>
+        </section>
+        <section class="item">
+            <h3>Greenpath</h3>
+            <p>Пишні сади та небезпечні мешканці. Будь обережний з Hornet!</p>
+        </section>
+        <section class="item">
+            <h3>City of Tears</h3>
+            <p>Столиця, де вічно йде дощ. Музика та смуток у кожному кроці.</p>
+        </section>
+        <section class="item">
+            <h3>Crystal Peak</h3>
+            <p>Небезпечні шахти, наповнені блискучими кристалами та лазерами.</p>
+        </section>
+        <section class="item">
+            <h3>The Abyss</h3>
+            <p>Там, де народилася порожнеча. Місце без світла та звуку.</p>
+        </section>
+    </main>
+
+    <script>
+        function updateStyle() {
+            const title = document.getElementById("main_title");
+            const screenWidth = window.innerWidth; 
+
+            if (screenWidth <= 767) {
+                
+                title.textContent = " Deepnest Mode";
+                title.style.color = "#4a4a4a"; 
+                document.body.style.backgroundColor = "#050505"; 
+            } 
+            else if (screenWidth <= 1024) { 
+                
+                title.textContent = " Greenpath Mode";
+                title.style.color = "#81c784";
+                document.body.style.backgroundColor = "#0d1a0d"; 
+            } 
+            else {
+                
+                title.textContent = " City of Tears Mode";
+                title.style.color = "#80deea";
+                document.body.style.backgroundColor = "#0b111a"; 
+            }
+        }
+
+        updateStyle();
+        window.addEventListener('resize', updateStyle);
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+}.grinch{
+  background-image:url(Tony-Tony-Chopper-PNG-Image-File.png) ;
+  background-position: center;
+  background-repeat:no-repeat ;
+  background-size:cover ;
+  height: 30%;
+  padding:25px 30px 15px 40px ;
+}
+.lesson{
+    font-size: 40px;
+    color: aqua;
+    text-shadow: 2px 2px 2px black;
+    line-height:40px ;
+}
+.year{
+font-size: 20px;
+padding-top: 20px;
+font-weight: 700;
+}
+.sale{
+color: brown;
+background-color: aquamarine;
+border-radius: 50px;
+padding: 10px;
+text-shadow: none;
+}

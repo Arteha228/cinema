@@ -1,0 +1,13 @@
+.pxl{
+  width:32px;
+  transition:0.5s;
+  box-shadow: 5px 5px 10px black;
+}
+.icon{
+  text-align:center;
+  margin: top 50px;
+  border: 1px solid black;
+}
+.pic:hover{
+  transform: scale(1.2)
+}

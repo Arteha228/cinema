@@ -1,0 +1,25 @@
+.orange{
+    position: relative;
+    width: 150px;
+    height: 50px;
+    background: orange;
+   
+}
+.red{
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    background: red;
+    top:25px ;
+    left:25px ;
+    z-index: 11 ;
+}
+.yellow{
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    background: yellow;
+    top:15px ;
+    left:15px ;
+    z-index: 10;
+}

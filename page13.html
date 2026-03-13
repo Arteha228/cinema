@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/> 
+    <title>Document</title>
+    <style>
+        .my_form{
+            width: 300px; 
+            margin: 70px auto;
+        }
+        .text{
+            text-transform: capitalize;
+            font-size: 25px;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px;
+            display: block;
+        }
+        .input{
+            padding: 10px;
+            border: 1px solid black;
+            font-size: 20px;
+            color: gray;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        .submit{
+            background-color: rgb(32, 212, 32);
+            color: white;
+            text-transform: capitalize;
+            font-size: 20px;
+            text-align: center;
+            padding: 10px;
+            display: block;
+            width: 100%;
+            margin-top: 20px;
+            text-shadow: 2px 2px 2px black;
+            transition: 0.7s;
+        }
+        .submit:hover{
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <form class="my_form">
+        <label class="text">Name:</label>
+        <input type="text" placeholder="Enter your name" id="name" class="input" required>
+        <label class="text">Email:</label>
+        <input type="email" placeholder="example@mail.com" id="email" class="input" required>
+        <label class="text">Password:</label>
+        <input type="password" placeholder="Minimum of 6 characters" id="password" class="input" required>
+        <input type="submit" id="btn_submit" class="submit" value="Registration">
+    </form>
+    <script>
+        const form  = document.getElementById("Registration")
+        const MIN_NAME_LENGTH = 3
+        const MIN_PASSWORD_LENGTH = 6
+        const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; 
+        form.onsubmit = function(event){
+            event.preventDefault()
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+            if(name.length < MIN_NAME_LENGTH){
+                alert("Ім'я повинно містити не менше " + MIN_NAME_LENGTH +  " символів")
+                return;
+            }
+            if(!EMAIL_PATTERN.test(email)){
+                alert("Введіть коректний email адресу")
+                return
+            }
+            if(password.length < MIN_PASSWORD_LENGTH ){
+                alert("пороль повинен бути довжиною мінімум"+MIN_PASSWORD_LENGTH+"символів")
+                return 
+            }
+                alert("Форма успішно відправлена")
+                form.reset()
+        }
+    </script>
+</body>
+</html>

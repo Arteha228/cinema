@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript</title>
+</head>
+<body>
+    <style>
+    .topic{
+        font-size: 40px;
+        text-align: center;
+        margin-top: 50px;
+        margin-bottom: 20px;
+        color: palegoldenrod;
+        text-shadow: 2px 2px 2px red;
+    }
+    .rules{
+        font-size: 20px;
+        line-height: 35px;
+        font-family: cursive;
+        width: 30%;
+        margin:auto ;
+        margin-bottom: 15px;
+    }
+    #GuessField{
+        display: block;
+        width: 10%;
+        margin:10px auto ;
+        padding: 7px;
+        border-radius: 15px;
+        border:2px solid red;
+        font-size: 20px;
+        color:red;
+    }
+    .btn{
+        display: block;
+        padding: 10px;
+        border-radius: 15px;
+        background-color: green;
+        color: white;
+        text-shadow: 2px 2px 2px black;
+        width: 30%;
+        margin-left: 570px;
+        margin-top: 25px;
+        font-size: 20px;
+        transition: 0.7s;
+        border: none;
+    }
+    .btn:hover{
+        background-color: lawngreen;
+        color: yellow;
+    }
+    </style>
+    <h1 class="topic">Guess the Number</h1>
+
+    <p class="rules">Спробуйте вгадати число від 1 до 10</p>
+
+    <input type="number" id="GuessField" placeholder="Ваше число">
+
+    <button class="btn" onclick="checkGuess()">спробувати</button>
+    
+    <script>
+        function checkGuess(){
+     let comp_min = 1
+     let comp_max = 10
+     let randomNumber = Math.floor(Math.random()*(comp_max-comp_min+1))+comp_min
+    let user_number = parseInt(document.getElementById("GuessField").value);
+   if (randomNumber == user_number) {
+        alert("Вітаю ви вгадали");
+        } else {
+        alert("Ви не вгадали. Було загадано число " + randomNumber);
+    }
+}
+    </script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/> 
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .header{
+            background-color: darkgreen;
+            height: 100px;
+            padding: 20px;
+            display: flex;
+        }
+        .eco{
+            color: white;
+            font: 30px;
+        }
+        .a{
+            text-decoration: none;
+        }
+        .button{
+            margin-left: 100px;
+            margin-right: 30px;
+        }
+        #toggleContrast{
+            margin-left: 90px;
+        }
+        .menu_ul{
+            display: flex;
+            color:white;
+            font-size: 18px;
+        }
+    </style>
+    <header class="header">
+     <a href="#">
+     <h1 class="eco">ECO</h1>
+    </a>
+    <div class="button">
+    <button id="icreseText">Збільшення тексту</button>
+    <button id="toggleContrast">Збільшення контрасту</button>
+    </div>
+    <nav class="menu">
+        <ul class="menu_ul">
+        <li class="menu_ul">Чому важливо</li>
+        <li class="menu_ul">Як допомогти</li>
+        <li class="menu_ul">Функції сайту</li>
+        <li class="menu_ul">Контакти</li>
+        </ul>
+    </nav>
+    </header>
+    <script>
+        const icreseTextButton = document.getElementById("icreseText")
+        const toggleContrastButton = document.getElementById("toggleContrast")
+       let textSize = 16;
+       let isHighContrast = false;
+       icreseTextButton.onclick = function(){
+        textSize+=2;
+        document.body.style.fontSize = textSize +"px";
+       }
+       toggleContrastButton.onclick = function(){
+       isHighContrast = ! isHighContrast;
+       if(toggleContrast){
+        document.body.style.backgroundColor = "#000 "
+        document.body.style.Color = "#FFF"
+       }else
+        document.body.style.backgroundColor =  ""
+        document.body.style.Color = ""
+       }
+    </script>
+</body>
+</html>

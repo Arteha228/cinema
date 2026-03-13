@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн тести на кмітливість та логіку — Спробуйте прямо зараз</title>
+    <meta name="description" content="Тести на кмітливість і логіку онлайн. Цікаві запитання, корисні для розвитку мислення.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="header__title">Онлайн тести на кмітливість</h1>
+        <p class="header-sub-title">Перевірте свою логіку та мислення за допомогою наших запитань!</p>
+    </header>
+
+    <main class="main">
+        <section class="quiz__section">
+            <div class="quiz__container _container">
+                <h2 class="quiz__title">Тестові запитання</h2>
+
+                <ul class="quiz__list">
+                    <li class="quiz__item">
+                        <p class="quiz__question">
+                            <strong>Питання 1:</strong>
+                            <span>У мене є чотири ноги, але я не можу ходити. Хто я?</span>
+                        </p>
+                        <button type="button" class="quiz__btn" onclick="toggleAnswer('ans1')">Показати відповідь</button>
+                        <p id="ans1" class="quiz__answer">Це стіл!</p>
+                    </li>
+
+                    <li class="quiz__item">
+                        <p class="quiz__question">
+                            <strong>Питання 2:</strong>
+                            <span>Чим більше я беру, тим більше залишаю позаду. Що це?</span>
+                        </p>
+                        <button type="button" class="quiz__btn" onclick="toggleAnswer('ans2')">Показати відповідь</button>
+                        <p id="ans2" class="quiz__answer">Сліди.</p>
+                    </li>
+
+                    <li class="quiz__item">
+                        <p class="quiz__question">
+                            <strong>Питання 3:</strong>
+                            <span>Що падає, але ніколи не піднімається?</span>
+                        </p>
+                        <button type="button" class="quiz__btn" onclick="toggleAnswer('ans3')">Показати відповідь</button>
+                        <p id="ans3" class="quiz__answer">Дощ.</p>
+                    </li>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

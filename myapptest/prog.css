@@ -1,0 +1,87 @@
+.grey{
+    background-color: lightgray;
+}
+.box{
+    background-color: white;
+    width: 85%;
+    padding: 10px;
+    margin: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+.cv{
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size:18px;
+    border-radius:50px;
+}
+.green{
+     background-color: lightgreen;
+}
+.purple{
+    background-color: lightpink;
+    color:purple;
+}
+.button{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.developer{
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size:30px;
+    font-weight: 700;
+    margin-left: 70px;
+}
+.text{
+    font-size: 20px;
+    line-height: 40px;
+    color: grey;
+    padding: 20px;
+}
+.salary{
+    margin-left: 70px;
+    font-weight: 300;
+}
+.seo{
+    font-size: 30px;
+    margin-left: 70px;
+    font-weight: 700;
+    margin-right: 30px;
+}
+.flag{
+    width: 40px;
+    border-radius: 50%;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+.distance{
+    font-weight: 100;
+}
+.block{
+    display: flex;
+    margin-bottom: 50px;
+}
+.right_text{
+    display: inline-block;
+}
+.left{
+    width: 20%;
+    margin-left: 70px;
+}
+.left_text{
+    font-size: 25px;
+    color:grey;
+}
+.right{
+    width: 30%;
+    margin-left: 700px;
+}
+.imeges{
+    width: 30px;
+}
+.right_text{
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: capitalize;
+} 

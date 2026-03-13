@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/> 
+    <title>Document</title>
+</head>
+<body>
+<script>
+    user = [{name:"Anna",email:"anna@gmail.com"}]
+   function isValidName(name){
+        return name.leng > 2 
+    }
+    if(!isValidName(name)){
+        alert("В імені має бути не менше 2 символів")
+    }
+    function isValidPassword(password) {
+    return password.length >= 6;
+}
+
+
+let password = "123";
+
+if (!isValidPassword(password)) {
+    alert("Пароль має бути не менше 6 символів");
+}
+function isEmailExists(email){
+    for(let i = 0; i<users.length; i++){
+        if(users[i].email == email){
+            return true;
+        }
+    }
+    return false;
+}
+if(isEmailExists(email)){
+    alert("користувач з таким email вже існує")
+}
+</script>
+
+</body>
+</html>
