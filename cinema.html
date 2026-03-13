@@ -7,6 +7,19 @@
     <title>Топ фільмів для перегляду</title>
 
     <link rel="stylesheet" href="cinema.css">
+
+
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENFNEW1GKQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ENFNEW1GKQ');
+</script>
+
+
 </head>
 <body>
 
@@ -219,6 +232,9 @@
                     </article>
                 </div>
             </section>
+            <div>
+                <a href="./movie.html"  onclick="gtag('event', 'click', {'event_category': 'Link', 'event_label': 'Page Link'})">movies</a>
+            </div> 
 
         </main>
 
